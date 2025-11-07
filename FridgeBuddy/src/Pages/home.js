@@ -10,6 +10,7 @@ import AIAssistant from "../AiHandler/AIAssistant";
 import { useState } from "react";
 import { FaRobot } from "react-icons/fa";
 import { FaTimes } from "react-icons/fa";
+import AnimatedWrapper from "../Ui/AnimatedWrapper";
 
 let CardImage1 = new URL("../assets/image1.avif", import.meta.url).href;
 let CardImage2 = new URL("../assets/image2.jpg", import.meta.url).href;
@@ -69,9 +70,11 @@ function Home() {
 
   return (
     <>
+    <AnimatedWrapper>
       <div
         className={`min-h-screen ${isDark ? "bg-gray-900" : "bg-gray-50"} pt-5`}
       >
+        <AnimatedWrapper>
         {/* Hero Section */}
         <section
           className={`relative py-16 md:py-24 ${
@@ -195,8 +198,10 @@ function Home() {
             </div>
           </div>
         </section>
+        </AnimatedWrapper>
 
         {/* Features Section */}
+        <AnimatedWrapper>
         <section className={`py-16 ${isDark ? "bg-gray-700" : "bg-white"}`}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
@@ -248,8 +253,10 @@ function Home() {
             </div>
           </div>
         </section>
+        </AnimatedWrapper>
 
         {/* Main Actions Section */}
+        <AnimatedWrapper>
         <section className={`py-16 ${isDark ? "bg-gray-900" : "bg-gray-100"}`}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2
@@ -329,8 +336,10 @@ function Home() {
             </div>
           </div>
         </section>
+        </AnimatedWrapper>
 
         {/* Popular Categories */}
+        <AnimatedWrapper>
         <section className={`py-16 ${isDark ? "bg-gray-700" : "bg-white"}`}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2
@@ -361,16 +370,17 @@ function Home() {
             </div>
           </div>
         </section>
-
+        </AnimatedWrapper>
+        <AnimatedWrapper>
         {/* Recipe of the Day Section */}
         <section className={`py-16 ${isDark ? "bg-gray-900" : "bg-gray-50"}`}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <RecipeOfTheDay />
           </div>
-        </section>
-
+        </section> 
+        </AnimatedWrapper>
         {/* CTA Section */}
-        <section className="py-16 bg-gradient-to-r from-amber-400 to-orange-500">
+        <section className="py-16 bg-linear-to-r from-amber-400 to-orange-500">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
               Ready to Cook Smarter?
@@ -414,6 +424,7 @@ function Home() {
           </div>
         )}
       </div>
+      </AnimatedWrapper>
     </>
   );
 }

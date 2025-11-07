@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { useSelector } from "react-redux";
 let CardImage = new URL('../assets/image1.avif',import.meta.url).href;
+import AnimatedWrapper from "../Ui/AnimatedWrapper";
 export default function SearchByRecipe(){
     let [apiData,setApiData] = useState([]);
     let isDark = useSelector((state)=>state.isDark.isDark);
@@ -17,6 +18,7 @@ export default function SearchByRecipe(){
     },[text]);
     return(
        <>
+       <AnimatedWrapper>
       <div className={`${isDark?'bg-gray-800':'bg-gray-200'} h-screen`}>
        <div className={`${isDark?'bg-gray-800':'bg-gray-200'} pt-24 flex flex-col gap-3 h-screen`}>
          <div className="lg:mx-24 mx-5 flex justify-center items-center">
@@ -56,6 +58,7 @@ export default function SearchByRecipe(){
         </div>
        </div>
       </div>
+      </AnimatedWrapper>
        </>
     );
 }

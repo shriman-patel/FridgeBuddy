@@ -102,8 +102,8 @@ export default function InformationPage(){
                     </div>
                   ))
                 :
-                <div className="text-2xl">Not Available
-                <p>You Can Search On Google</p>
+                <div className="text-2xl text-black">Not Available
+                <p className="text-black">You Can Search On Google</p>
                 <p>Or visit - <Link target="_blank" to={`https://www.allrecipes.com/search?q=${splitedTitle}`} className="text-blue-500">Site</Link></p>
                 </div>}
                 </div>

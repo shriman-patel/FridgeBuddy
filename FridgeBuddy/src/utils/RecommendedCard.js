@@ -1,10 +1,14 @@
 import InformationPage from '../Pages/InformationPage';
 import { useNavigate,Link } from 'react-router';
 let CardImage = new URL('../assets/image1.avif',import.meta.url).href;
+import AnimatedWrapper from '../Ui/AnimatedWrapper';
+
+
 export default function RecommendedCard({obj}){
   const fallbackImage = CardImage;
   let Navigate = useNavigate();
   return (
+    <AnimatedWrapper>
     <div className="max-w-sm w-full bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-transform duration-300 hover:scale-105">
   {/* Image Section */}
   <img
@@ -30,6 +34,6 @@ export default function RecommendedCard({obj}){
     </div>
   </div>
 </div>
-
+</AnimatedWrapper>
   );
 }
